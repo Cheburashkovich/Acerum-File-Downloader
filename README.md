@@ -41,7 +41,7 @@ Install the dependency with:
 ## 📦 Installation
 Clone the repository:
 
-git clone https://github.com/yourusername/acerum.git
+git clone https://github.com/ChipsMaker/Acerum-File-Downloader.git
 cd acerum
 
 No further build steps are required – the script is ready to run.
